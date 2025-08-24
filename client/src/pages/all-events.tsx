@@ -7,15 +7,15 @@ import EventFilters from "@/components/events/event-filters";
 import { Event } from "@shared/schema";
 
 export default function AllEvents() {
-  const [locationFilter, setLocationFilter] = useState("");
-  const [typeFilter, setTypeFilter] = useState("");
+  const [locationFilter, setLocationFilter] = useState("all");
+  const [typeFilter, setTypeFilter] = useState("all");
 
   const { data: events = [], isLoading } = useQuery<Event[]>({
     queryKey: ["/api/events", locationFilter, typeFilter, "all"],
     queryFn: async () => {
       const params = new URLSearchParams();
-      if (locationFilter) params.append('location', locationFilter);
-      if (typeFilter) params.append('type', typeFilter);
+      if (locationFilter && locationFilter !== 'all') params.append('location', locationFilter);
+      if (typeFilter && typeFilter !== 'all') params.append('type', typeFilter);
       // Don't filter by location for "All Events" page
       
       const response = await fetch(`/api/events?${params}`);

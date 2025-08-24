@@ -10,8 +10,8 @@ import Chatbot from "@/components/chat/chatbot";
 import { Event } from "@shared/schema";
 
 export default function Home() {
-  const [locationFilter, setLocationFilter] = useState("");
-  const [typeFilter, setTypeFilter] = useState("");
+  const [locationFilter, setLocationFilter] = useState("all");
+  const [typeFilter, setTypeFilter] = useState("all");
   const [locationEnabled, setLocationEnabled] = useState(false);
   const [userLocation, setUserLocation] = useState<{latitude: number, longitude: number} | null>(null);
 
@@ -19,8 +19,8 @@ export default function Home() {
     queryKey: ["/api/events", locationFilter, typeFilter],
     queryFn: async () => {
       const params = new URLSearchParams();
-      if (locationFilter) params.append('location', locationFilter);
-      if (typeFilter) params.append('type', typeFilter);
+      if (locationFilter && locationFilter !== 'all') params.append('location', locationFilter);
+      if (typeFilter && typeFilter !== 'all') params.append('type', typeFilter);
       
       const response = await fetch(`/api/events?${params}`);
       return response.json();

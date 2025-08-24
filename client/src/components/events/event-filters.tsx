@@ -23,7 +23,7 @@ export default function EventFilters({
           <SelectValue placeholder="All Locations" />
         </SelectTrigger>
         <SelectContent className="bg-space-dark border-space-purple/30">
-          <SelectItem value="">All Locations</SelectItem>
+          <SelectItem value="all">All Locations</SelectItem>
           <SelectItem value="nearby">Nearby Events</SelectItem>
           <SelectItem value="mumbai">Mumbai</SelectItem>
           <SelectItem value="delhi">Delhi</SelectItem>
@@ -41,7 +41,7 @@ export default function EventFilters({
           <SelectValue placeholder="All Types" />
         </SelectTrigger>
         <SelectContent className="bg-space-dark border-space-purple/30">
-          <SelectItem value="">All Types</SelectItem>
+          <SelectItem value="all">All Types</SelectItem>
           <SelectItem value="houseparties">House Parties</SelectItem>
           <SelectItem value="concerts">Concerts</SelectItem>
           <SelectItem value="shows">Shows</SelectItem>
