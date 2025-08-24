@@ -20,20 +20,28 @@ function Router() {
 
   return (
     <Switch>
+      {/* Public routes available to everyone */}
+      <Route path="/about" component={About} />
+      <Route path="/all-events" component={AllEvents} />
+      <Route path="/events/:id" component={EventDetail} />
+      
+      {/* Home route - different for authenticated vs non-authenticated */}
       {isLoading || !isAuthenticated ? (
         <Route path="/" component={Landing} />
       ) : (
+        <Route path="/" component={Home} />
+      )}
+      
+      {/* Protected routes - only for authenticated users */}
+      {isAuthenticated && (
         <>
-          <Route path="/" component={Home} />
-          <Route path="/events/:id" component={EventDetail} />
           <Route path="/profile" component={Profile} />
           <Route path="/admin" component={Admin} />
-          <Route path="/all-events" component={AllEvents} />
           <Route path="/past-events" component={PastEvents} />
           <Route path="/register-event" component={RegisterEvent} />
-          <Route path="/about" component={About} />
         </>
       )}
+      
       <Route component={NotFound} />
     </Switch>
   );
