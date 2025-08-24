@@ -1,0 +1,47 @@
+So im gonna be building a website for a event management firm, spacefusion and i need help with that
+its gonna be a full fledged working website which you ar gonna build and ill send you the entire plan
+
+the homepage has the photo of company logo as header ill send that photo with tag company name
+
+the background of the site is gonna be playing muted vids which ill send you with the tag bg vids
+
+also there would be list of events on the homepage, with a location filter, by default we need smth to take location access from the user and show events around him 
+another filter option to filter events by their type, houseparties, concerts, shows, openmics, comedy shows,
+
+the list of events will have all the events, divided in horizontal sections, their banners, event name, location, available passes
+when user clicks on it itll direct to another page containing, the flyer of the event, the passes sec (available passes/total passes), price, location(also the map link opens when the location is clicked), a brief desc of the event
+
+on the homepage in the right bottom there would be a ai chatbot button, this ai will have all the description of the events and everything available on the site and provide appropriate information as the user asks
+
+on the left top there would be the menu button but no name, but a symbol of menu with three lines and dots
+when pressed it opens, the background of the menu would be translucent black, with different options placed in horizonatl sections
+
+the first option in menu would be "your profile" which when pressed opens login page if the user isn't alr logged in, once the profile page opens it has the user name beside the random user photo, member since date, itll have options like
+your passes(stores passes bought of upcoming events), events attended list, payment receipts history, and apply to be a partner button, (pls add if anything necessary here)
+
+second opt is all events, which has list of all upcoming events without being filtered by location
+
+third button, past event records, itll be having list of all the past events, with the vids of the event uploaded by admin
+
+register your own event, users can register their own event in this, where they are supposed to enter details of their event, event banner, event flyer, event name, capacity, price per pass, description, location, also a 10% platform fee would be charged form the event organiser
+
+next option would be about space fusion
+
+
+next to it would be admin dashboard, here only admins can login, ill send you the list of admin gmail accs nd password which can login
+
+in the admin dash board the admin has options to add event, register their own event in this, where they are supposed to enter details of their event, event banner, event flyer, event name, capacity, price per pass, description, location
+
+approve events added by users of the website
+
+remove events
+
+read all the chats of the ai chat bot
+
+payment history of all the payments received through Paytm, help me link my Paytm to the event passes
+
+ add memories opt where admin can add event memories to the past events 
+
+add about spacefusin where admin can add, edit description and photos in about space fusion option
+
+add more admin accounts where he can register other gmail ids as admin accounts for the page
