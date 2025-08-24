@@ -32,52 +32,52 @@ export default function Navigation({ isOpen, onClose }: NavigationProps) {
 
         <nav className="space-y-4">
           <Link href="/profile" onClick={handleLinkClick}>
-            <a className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group"
+            <div className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group cursor-pointer"
                data-testid="link-profile">
               <User className="text-space-cyan group-hover:text-white" />
               <span className="font-medium">Your Profile</span>
-            </a>
+            </div>
           </Link>
           
           <Link href="/all-events" onClick={handleLinkClick}>
-            <a className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group"
+            <div className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group cursor-pointer"
                data-testid="link-all-events">
               <Calendar className="text-space-emerald group-hover:text-white" />
               <span className="font-medium">All Events</span>
-            </a>
+            </div>
           </Link>
           
           <Link href="/past-events" onClick={handleLinkClick}>
-            <a className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group"
+            <div className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group cursor-pointer"
                data-testid="link-past-events">
               <History className="text-space-orange group-hover:text-white" />
               <span className="font-medium">Past Event Records</span>
-            </a>
+            </div>
           </Link>
           
           <Link href="/register-event" onClick={handleLinkClick}>
-            <a className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group"
+            <div className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group cursor-pointer"
                data-testid="link-register-event">
               <Plus className="text-space-purple group-hover:text-white" />
               <span className="font-medium">Register Your Event</span>
-            </a>
+            </div>
           </Link>
           
           <Link href="/about" onClick={handleLinkClick}>
-            <a className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group"
+            <div className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group cursor-pointer"
                data-testid="link-about">
               <Info className="text-space-cyan group-hover:text-white" />
               <span className="font-medium">About SpaceFusion</span>
-            </a>
+            </div>
           </Link>
           
           {user?.isAdmin && (
             <Link href="/admin" onClick={handleLinkClick}>
-              <a className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group"
+              <div className="flex items-center space-x-3 p-3 rounded-lg hover:bg-space-purple/20 transition-colors group cursor-pointer"
                  data-testid="link-admin">
                 <Settings className="text-red-400 group-hover:text-white" />
                 <span className="font-medium">Admin Dashboard</span>
-              </a>
+              </div>
             </Link>
           )}
         </nav>
